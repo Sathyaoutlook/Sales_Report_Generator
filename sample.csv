@@ -1,0 +1,8 @@
+Date,Invoice ID,Customer Name,Product,Category,Quantity,Unit Price,Total Sale
+2025-06-01,INV001,Anita Rao,Laptop,Electronics,2,65000,130000
+2025-06-01,INV002,Suraj Menon,Smartphone,Electronics,3,20000,60000
+2025-06-02,INV003,Sneha Iyer,Office Chair,Furniture,5,4500,22500
+2025-06-03,INV004,Vikram Kumar,Bookshelf,Furniture,1,7000,7000
+2025-06-04,INV005,Priya Nair,Printer,Electronics,2,12000,24000
+2025-06-04,INV006,Karthik Sharma,Notebook,Stationery,10,120,1200
+2025-06-05,INV007,Ayesha Khan,Desk Lamp,Home Decor,4,800,3200
